@@ -965,6 +965,15 @@
             "sampling"
           ],
           "value_style": "80 ± 20 mΩ 外部短路迴路；覆蓋薄紙與粗棉布"
+        },
+        {
+          "key": "applicability",
+          "label_zh": "適用對象與條件",
+          "order": 8,
+          "merged_from": [
+            "applicability"
+          ],
+          "value_style": "20% 至 80% SOC 充電時間 ≤ 15 分鐘之快充單體"
         }
       ]
     },

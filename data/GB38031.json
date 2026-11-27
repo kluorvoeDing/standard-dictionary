@@ -368,7 +368,7 @@
     },
     {
       "id": "GB38031-8.1.8",
-      "normalized_id": "ELEC-CC",
+      "normalized_id": "ELEC-SC-EXT",
       "name_zh": "快充循環後安全試驗 (電池單體)",
       "name_en": "Safety After Fast-Charge Cycling Test (Cell)",
       "section": "8.1.8",
