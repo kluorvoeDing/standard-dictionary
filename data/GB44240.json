@@ -521,22 +521,22 @@
     },
     {
       "id": "GB44240-7.7",
-      "normalized_id": "ELEC-SC-INT",
+      "normalized_id": "MECH-NAIL",
       "name_zh": "淺刺 (模擬內部短路)",
       "name_en": "Shallow Penetration (Simulated Internal Short Circuit)",
       "section": "7.7",
-      "category": "ELEC",
-      "subcategory": "內部短路",
+      "category": "MECH",
+      "subcategory": "淺刺 (Shallow Penetration)",
       "test_objects": [
         "CELL"
       ],
       "conditions": {
-        "apparatus": {
-          "value": "Φ 5 mm 鋼針",
+        "nail_diameter": {
+          "value": "直徑 Φ5 mm 耐高溫鋼針",
           "detail": "耐高溫鋼針，圓錐角 45°。",
           "source_reference": "7.7"
         },
-        "speed": {
+        "penetration_speed": {
           "value": "0.1 mm/s",
           "detail": "刺入速度 0.1 mm/s。",
           "source_reference": "7.7"
@@ -869,11 +869,11 @@
     },
     {
       "id": "GB44240-8.6",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "BMS-TEMP-CTRL",
       "name_zh": "過熱控制",
       "name_en": "Overheat Control",
       "section": "8.6",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "過熱",
       "test_objects": [
         "PACK_SYSTEM"
@@ -1208,7 +1208,7 @@
       },
       "exemptions": [],
       "related_tests": [],
-      "normalized_id": "THERM-FIRE"
+      "normalized_id": "THERM-FLAME"
     },
     {
       "id": "GB44240-9.3",

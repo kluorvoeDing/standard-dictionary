@@ -232,7 +232,7 @@
       "name_zh": "高溫外殼應力 (Case Stress at High Ambient Temperature)",
       "name_en": "Case Stress at High Ambient Temperature (Battery)",
       "section": "7.2.2",
-      "category": "THERM",
+      "category": "MECH",
       "subcategory": "外殼應力 (Case/Mold Stress)",
       "test_objects": [
         "PACK_SYSTEM"

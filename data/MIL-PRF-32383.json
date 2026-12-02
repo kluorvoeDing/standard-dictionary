@@ -192,7 +192,7 @@
     },
     {
       "id": "MIL-PRF-32383-4.7.3.5",
-      "normalized_id": "THERM-SHOCK",
+      "normalized_id": "THERM-CYCLE",
       "name_zh": "溫度衝擊試驗",
       "name_en": "Temperature Shock",
       "section": "4.7.3.5",
@@ -1462,7 +1462,7 @@
     },
     {
       "id": "MIL-PRF-32383-4.7.4.13",
-      "normalized_id": "MECH-PROJ",
+      "normalized_id": "MECH-BALLISTIC",
       "name_zh": "武器射擊試驗",
       "name_en": "Weapons Characterization",
       "section": "4.7.4.13",

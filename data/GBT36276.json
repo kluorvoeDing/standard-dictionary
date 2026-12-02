@@ -486,7 +486,7 @@
     },
     {
       "id": "GBT36276-6.7.4.2.1",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "THERM-PROP",
       "name_zh": "初始熱失控性能試驗",
       "name_en": "Initial Thermal Runaway Test",
       "section": "6.7.4.2",
@@ -543,7 +543,7 @@
     },
     {
       "id": "GBT36276-6.7.4.2.2",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "THERM-PROP",
       "name_zh": "循環後熱失控性能試驗",
       "name_en": "Post-cycle Thermal Runaway Test",
       "section": "6.7.4.2.2",
@@ -777,7 +777,7 @@
       "name_zh": "鹽霧性能試驗",
       "name_en": "Salt Mist Performance Test",
       "section": "6.7.3.1",
-      "category": "MECH",
+      "category": "THERM",
       "subcategory": "鹽霧性能試驗",
       "test_objects": [
         "MODULE"
@@ -851,7 +851,7 @@
       "name_zh": "交變濕熱性能試驗",
       "name_en": "Damp Heat Cyclic Performance Test",
       "section": "6.7.3.2",
-      "category": "MECH",
+      "category": "THERM",
       "subcategory": "交變濕熱性能試驗",
       "test_objects": [
         "MODULE"
@@ -921,7 +921,7 @@
     },
     {
       "id": "GBT36276-6.7.3.3",
-      "normalized_id": "ELEC-IR-ALT",
+      "normalized_id": "ELEC-IR",
       "name_zh": "高海拔絕緣性能試驗",
       "name_en": "High Altitude Insulation Resistance Test",
       "section": "6.7.3.3",
@@ -976,7 +976,7 @@
     },
     {
       "id": "GBT36276-6.7.3.4",
-      "normalized_id": "ELEC-WV-ALT",
+      "normalized_id": "ELEC-IR",
       "name_zh": "高海拔耐壓性能試驗",
       "name_en": "High Altitude Withstand Voltage Test",
       "section": "6.7.3.4",
@@ -1038,7 +1038,7 @@
     },
     {
       "id": "GBT36276-6.7.4.1",
-      "normalized_id": "THERM-ADIA",
+      "normalized_id": "THERM-STAB",
       "name_zh": "絕熱溫升特性試驗",
       "name_en": "Adiabatic Temperature Rise Characteristic Test",
       "section": "6.7.4.1",

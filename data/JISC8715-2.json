@@ -767,11 +767,11 @@
     },
     {
       "id": "JISC8715-2-8.2.4",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "BMS-TEMP-CTRL",
       "name_zh": "過熱控制測試 (Overheating Control) — BMS",
       "name_en": "Overheating Control (Battery System)",
       "section": "8.2.4",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "熱濫用 (Thermal Abuse / Heating) — BMS 功能測試",
       "test_objects": [
         "PACK_SYSTEM"

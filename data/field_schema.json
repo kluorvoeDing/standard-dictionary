@@ -11,8 +11,8 @@
   ],
   "groups": {
     "ELEC-CC": {
-      "name_zh": "快充循環後安全試驗 (電池單體)",
-      "standards_count": 6,
+      "name_zh": "持續充電 / 恆壓充電",
+      "standards_count": 1,
       "fields": [
         {
           "key": "charge",
@@ -297,6 +297,14 @@
             "scenario2"
           ],
           "value_style": "僅部分標準規定"
+        },
+        {
+          "key": "operation",
+          "label_zh": "操作方式",
+          "order": 18,
+          "merged_from": [
+            "operation"
+          ]
         }
       ]
     },
@@ -437,6 +445,30 @@
             "ac_voltage"
           ],
           "value_style": "僅部分標準規定"
+        },
+        {
+          "key": "pressure",
+          "label_zh": "環境氣壓",
+          "order": 15,
+          "merged_from": [
+            "pressure"
+          ]
+        },
+        {
+          "key": "temperature",
+          "label_zh": "環境溫度",
+          "order": 16,
+          "merged_from": [
+            "temperature"
+          ]
+        },
+        {
+          "key": "hold_time",
+          "label_zh": "保持時間",
+          "order": 17,
+          "merged_from": [
+            "hold_time"
+          ]
         }
       ]
     },
@@ -1466,6 +1498,22 @@
             "duration"
           ],
           "value_style": "20 ± 5 °C"
+        },
+        {
+          "key": "waveform",
+          "label_zh": "衝擊方式 / 波形",
+          "order": 11,
+          "merged_from": [
+            "waveform"
+          ]
+        },
+        {
+          "key": "mounting",
+          "label_zh": "鋼棒與重錘規格",
+          "order": 12,
+          "merged_from": [
+            "mounting"
+          ]
         }
       ]
     },
@@ -1557,6 +1605,15 @@
             "initial_test_conditions"
           ],
           "value_style": "20 ± 5 °C；55 °C"
+        },
+        {
+          "key": "depth",
+          "label_zh": "刺入深度",
+          "order": 9,
+          "merged_from": [
+            "depth"
+          ],
+          "value_style": "10 mm 或 30% 厚度"
         }
       ]
     },
@@ -1678,11 +1735,19 @@
             "method"
           ],
           "value_style": "20 ± 5 °C；20 ± 10 °C"
+        },
+        {
+          "key": "collision_pulse",
+          "label_zh": "碰撞脈衝",
+          "order": 10,
+          "merged_from": [
+            "collision_pulse"
+          ]
         }
       ]
     },
     "MECH-STRESS": {
-      "name_zh": "電池組 - 提把強度試驗",
+      "name_zh": "模具 / 高溫外殼應力",
       "standards_count": 12,
       "fields": [
         {
@@ -2193,11 +2258,19 @@
             "recording"
           ],
           "value_style": "100% SOC；系統：≥ 50% SOC"
+        },
+        {
+          "key": "shock_params",
+          "label_zh": "溫度衝擊參數",
+          "order": 7,
+          "merged_from": [
+            "shock_params"
+          ]
         }
       ]
     },
     "THERM-FIRE": {
-      "name_zh": "火燒與材料耐燃試驗 (Fire Exposure and Flammability Test)",
+      "name_zh": "外部火燒",
       "standards_count": 14,
       "fields": [
         {
@@ -2699,6 +2772,54 @@
             "method"
           ],
           "value_style": "軟包電芯施加物理約束以防膨脹"
+        },
+        {
+          "key": "start_temp",
+          "label_zh": "起始溫度",
+          "order": 8,
+          "merged_from": [
+            "start_temp"
+          ]
+        },
+        {
+          "key": "temp_step",
+          "label_zh": "溫度階躍",
+          "order": 9,
+          "merged_from": [
+            "temp_step"
+          ]
+        },
+        {
+          "key": "end_temp",
+          "label_zh": "終止溫度",
+          "order": 10,
+          "merged_from": [
+            "end_temp"
+          ]
+        },
+        {
+          "key": "hold_time_initial",
+          "label_zh": "首階保持時間",
+          "order": 11,
+          "merged_from": [
+            "hold_time_initial"
+          ]
+        },
+        {
+          "key": "hold_time_subsequent",
+          "label_zh": "後續保持時間",
+          "order": 12,
+          "merged_from": [
+            "hold_time_subsequent"
+          ]
+        },
+        {
+          "key": "measurement_period",
+          "label_zh": "計算區間",
+          "order": 13,
+          "merged_from": [
+            "measurement_period"
+          ]
         }
       ]
     },

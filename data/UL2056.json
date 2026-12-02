@@ -88,7 +88,7 @@
     },
     {
       "id": "UL2056-13",
-      "normalized_id": "ELEC-OCUR",
+      "normalized_id": "ELEC-OC",
       "name_zh": "電池異常充電測試 (Abnormal Charging of the Battery Test)",
       "name_en": "Section 13: Abnormal Charging of the Battery Test",
       "section": "13",
@@ -510,7 +510,7 @@
     },
     {
       "id": "UL2056-22",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ENCL",
       "name_zh": "穩態均勻力測試 (Steady Uniform Force Test)",
       "name_en": "Section 22: Steady Uniform Force Test",
       "section": "22",
@@ -597,7 +597,7 @@
     },
     {
       "id": "UL2056-23",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ENCL",
       "name_zh": "撓曲力測試 (Flexing Force Test)",
       "name_en": "Section 23: Flexing Force Test",
       "section": "23",
@@ -689,7 +689,7 @@
       "name_zh": "模具應力釋放測試 (Mold Stress Relief Test)",
       "name_en": "Section 24: Mold Stress Relief Test",
       "section": "24",
-      "category": "THERM",
+      "category": "MECH",
       "subcategory": "熱穩定性 (Thermal Stability)",
       "test_objects": [
         "PACK_SYSTEM"

@@ -905,7 +905,7 @@
     },
     {
       "id": "GB47741-8.8",
-      "normalized_id": "THERM-FIRE",
+      "normalized_id": "THERM-FLAME",
       "name_zh": "阻燃要求 (鋰/鈉電池組)",
       "name_en": "Flame retardance (Li/Na Pack)",
       "section": "8.8",
@@ -1416,7 +1416,7 @@
       "name_zh": "互認協同 (鋰/鈉電池組)",
       "name_en": "Mutual recognition (Li/Na Pack)",
       "section": "9.4",
-      "category": "ELEC",
+      "category": "BMS",
       "test_objects": [
         "PACK_SYSTEM"
       ],
@@ -1454,7 +1454,7 @@
       "name_zh": "欠壓禁用 (鋰/鈉電池組)",
       "name_en": "Under voltage disable (Li/Na Pack)",
       "section": "9.5.2",
-      "category": "ELEC",
+      "category": "BMS",
       "test_objects": [
         "PACK_SYSTEM"
       ],
@@ -1529,7 +1529,7 @@
       "name_zh": "充電溫度保護 (鋰/鈉電池組)",
       "name_en": "Charging temperature protection (Li/Na Pack)",
       "section": "9.9",
-      "category": "ELEC",
+      "category": "BMS",
       "test_objects": [
         "PACK_SYSTEM"
       ],
@@ -1581,7 +1581,7 @@
       "name_zh": "放電溫度保護 (鋰/鈉電池組)",
       "name_en": "Discharging temperature protection (Li/Na Pack)",
       "section": "9.10",
-      "category": "ELEC",
+      "category": "BMS",
       "test_objects": [
         "PACK_SYSTEM"
       ],

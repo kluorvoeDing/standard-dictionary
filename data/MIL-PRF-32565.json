@@ -196,7 +196,7 @@
       "name_zh": "低氣壓（高空）測試",
       "name_en": "Altitude (Operating and Non-Operating)",
       "section": "3.8.1.1 / 4.7.1.1",
-      "category": "ENV",
+      "category": "THERM",
       "test_objects": [
         "PACK_SYSTEM"
       ],
@@ -244,7 +244,7 @@
       "name_zh": "快速減壓測試",
       "name_en": "Rapid Decompression",
       "section": "3.8.1.2 / 4.7.1.2",
-      "category": "ENV",
+      "category": "THERM",
       "test_objects": [
         "PACK_SYSTEM"
       ],
@@ -278,7 +278,7 @@
     },
     {
       "id": "MIL-PRF-32565-4.7.3",
-      "normalized_id": "THERM-SHOCK",
+      "normalized_id": "THERM-CYCLE",
       "name_zh": "溫度衝擊測試",
       "name_en": "Temperature Shock",
       "section": "3.8.3 / 4.7.3",
@@ -397,7 +397,7 @@
       "name_zh": "浸水測試",
       "name_en": "Immersion",
       "section": "3.8.6 / 4.7.6",
-      "category": "ENV",
+      "category": "THERM",
       "test_objects": [
         "PACK_SYSTEM"
       ],
@@ -440,7 +440,7 @@
       "name_zh": "濕熱測試",
       "name_en": "Humidity",
       "section": "3.8.7 / 4.7.7",
-      "category": "ENV",
+      "category": "THERM",
       "test_objects": [
         "PACK_SYSTEM"
       ],
@@ -483,7 +483,7 @@
       "name_zh": "鹽霧測試",
       "name_en": "Salt Atmosphere",
       "section": "3.8.9 / 4.7.9",
-      "category": "ENV",
+      "category": "THERM",
       "test_objects": [
         "PACK_SYSTEM"
       ],
@@ -1397,7 +1397,7 @@
     },
     {
       "id": "MIL-PRF-32565-4.10.2.8.2.2",
-      "normalized_id": "MECH-PROJ",
+      "normalized_id": "MECH-BALLISTIC",
       "name_zh": "電池槍擊穿刺測試",
       "name_en": "Battery Projectile Penetration",
       "section": "3.11.2.7.2 / 4.10.2.8.2.2",

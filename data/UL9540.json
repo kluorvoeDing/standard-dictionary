@@ -19,11 +19,11 @@
   "tests": [
     {
       "id": "UL9540-30",
-      "normalized_id": "ELEC-CC",
+      "normalized_id": "THERM-TEMPTEST",
       "name_zh": "正常運行測試",
       "name_en": "Normal Operations Test",
       "section": "30",
-      "category": "ELEC",
+      "category": "THERM",
       "subcategory": "正常運行 (Normal Operation)",
       "test_objects": [
         "PACK_SYSTEM"
@@ -270,7 +270,7 @@
     },
     {
       "id": "UL9540-40.1",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ENCL",
       "name_zh": "壁掛固定裝置測試",
       "name_en": "Wall Mount Fixture Test",
       "section": "40.1",
@@ -384,7 +384,7 @@
     },
     {
       "id": "UL9540-40.3",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ENCL",
       "name_zh": "外殼穩態力測試",
       "name_en": "Enclosure Steady Force",
       "section": "40.3",
@@ -415,7 +415,7 @@
           "source_reference": "40.3.2"
         },
         "apparatus": {
-          "value": "直徑 30 mm 平面工具",
+          "value": "直徑 30 mm 圓形平面工具",
           "detail": "施加平面的直徑必須為 30 mm。",
           "source_reference": "40.3.2"
         },
@@ -451,7 +451,7 @@
       "name_zh": "模具應力測試",
       "name_en": "Mold Stress",
       "section": "40.4",
-      "category": "THERM",
+      "category": "MECH",
       "subcategory": "模具應力 (Mold Stress)",
       "test_objects": [
         "PACK_SYSTEM"
@@ -497,7 +497,7 @@
     },
     {
       "id": "UL9540-38",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-PRESS",
       "name_zh": "洩漏測試",
       "name_en": "Leakage Tests",
       "section": "38",
@@ -543,7 +543,7 @@
     },
     {
       "id": "UL9540-39",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-PRESS",
       "name_zh": "強度測試",
       "name_en": "Strength Tests",
       "section": "39",

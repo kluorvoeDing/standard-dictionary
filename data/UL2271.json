@@ -409,7 +409,7 @@
     },
     {
       "id": "UL2271-T29",
-      "normalized_id": "ELEC-CC",
+      "normalized_id": "ELEC-OC",
       "name_zh": "不平衡充電測試 (Imbalanced Charging Test)",
       "name_en": "Imbalanced Charging Test",
       "section": "29",
@@ -1016,7 +1016,7 @@
     },
     {
       "id": "UL2271-T38",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ENCL",
       "name_zh": "把手負載測試 (Handle Loading Test)",
       "name_en": "Handle Loading Test",
       "section": "38",
@@ -1068,7 +1068,7 @@
     },
     {
       "id": "UL2271-T39",
-      "normalized_id": "MECH-DROP",
+      "normalized_id": "MECH-ROLL",
       "name_zh": "翻滾測試 (Roll Over Test)",
       "name_en": "Roll Over Test",
       "section": "39",
@@ -1127,7 +1127,7 @@
     },
     {
       "id": "UL2271-T40",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ENCL",
       "name_zh": "應力釋放測試 - 電線固定 (Strain Relief Tests - Cord Anchorages)",
       "name_en": "Strain Relief Tests",
       "section": "40",

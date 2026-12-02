@@ -324,7 +324,7 @@
     },
     {
       "id": "UL1973-20",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "THERM-TEMPTEST",
       "name_zh": "溫度和工作極限測試 (Temperature and Operating Limits)",
       "name_en": "Temperature and Operating Limits Check Test",
       "section": "20",
@@ -847,7 +847,7 @@
     },
     {
       "id": "UL1973-E4",
-      "normalized_id": "MECH-SHOCK",
+      "normalized_id": "MECH-IMPACT",
       "name_zh": "單電池衝擊測試 (Cell Impact)",
       "name_en": "Cell Impact Test",
       "section": "Annex E4",
@@ -1023,7 +1023,7 @@
       ],
       "conditions": {
         "soc": {
-          "value": "0% SOC (完全放電)",
+          "value": "0% SOC (放電至終止電壓)",
           "detail": "在過充測試之前，單電池必須放電至指定的終止電壓 (0% SOC)。",
           "source_reference": "E7.1"
         },
@@ -1067,7 +1067,7 @@
     },
     {
       "id": "UL1973-E8",
-      "normalized_id": "ELEC-OD",
+      "normalized_id": "ELEC-FD",
       "name_zh": "單電池強制放電 (Cell Forced Discharge)",
       "name_en": "Cell Forced Discharge",
       "section": "Annex E8",
@@ -1078,7 +1078,7 @@
       ],
       "conditions": {
         "soc": {
-          "value": "0% SOC",
+          "value": "0% SOC (放電至終止電壓)",
           "detail": "放電至截止電壓 (0%)。",
           "source_reference": "E8.1"
         },
@@ -1117,7 +1117,7 @@
     },
     {
       "id": "UL1973-21",
-      "normalized_id": "ELEC-CC",
+      "normalized_id": "ELEC-OC",
       "name_zh": "不平衡充電測試 (Imbalanced Charging)",
       "name_en": "Imbalanced Charging Test",
       "section": "21",
@@ -1179,7 +1179,7 @@
       ],
       "conditions": {
         "soc": {
-          "value": "100% SOC (完全充電)",
+          "value": "100% SOC",
           "detail": "在開始溫度循環之前，電池系統必須完全充電 (100% SOC)。",
           "source_reference": "38.2；8.1"
         },

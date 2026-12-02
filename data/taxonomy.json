@@ -29,376 +29,703 @@
       "category": "ELEC",
       "name_zh": "外部短路",
       "name_en": "External Short Circuit",
-      "synonyms_en": ["short circuit", "short-circuit test", "external short-circuit"],
-      "synonyms_zh": ["外部短路", "短路測試"]
+      "synonyms_en": [
+        "short circuit",
+        "short-circuit test",
+        "external short-circuit"
+      ],
+      "synonyms_zh": [
+        "外部短路",
+        "短路測試"
+      ]
     },
     {
       "normalized_id": "ELEC-SC-INT",
       "category": "ELEC",
       "name_zh": "內部短路 / 強制內部短路",
       "name_en": "Internal Short Circuit / Forced Internal Short Circuit",
-      "synonyms_en": ["forced internal short circuit", "internal short", "nail penetration (部分等效)"],
-      "synonyms_zh": ["內部短路", "強制內部短路"]
+      "synonyms_en": [
+        "forced internal short circuit",
+        "internal short",
+        "nail penetration (部分等效)"
+      ],
+      "synonyms_zh": [
+        "內部短路",
+        "強制內部短路"
+      ]
     },
     {
       "normalized_id": "ELEC-OC",
       "category": "ELEC",
       "name_zh": "過充電",
       "name_en": "Overcharge",
-      "synonyms_en": ["overcharge", "abnormal charge", "overcharge protection test"],
-      "synonyms_zh": ["過充電", "過度充電", "異常充電"]
+      "synonyms_en": [
+        "overcharge",
+        "abnormal charge",
+        "overcharge protection test"
+      ],
+      "synonyms_zh": [
+        "過充電",
+        "過度充電",
+        "異常充電"
+      ]
     },
     {
       "normalized_id": "ELEC-FD",
       "category": "ELEC",
       "name_zh": "強制放電",
       "name_en": "Forced Discharge",
-      "synonyms_en": ["forced discharge", "forced over-discharge"],
-      "synonyms_zh": ["強制放電"]
+      "synonyms_en": [
+        "forced discharge",
+        "forced over-discharge"
+      ],
+      "synonyms_zh": [
+        "強制放電"
+      ]
     },
     {
       "normalized_id": "ELEC-OD",
       "category": "ELEC",
       "name_zh": "過放電",
       "name_en": "Over-discharge",
-      "synonyms_en": ["over-discharge", "over-discharge protection"],
-      "synonyms_zh": ["過放電", "過度放電"]
+      "synonyms_en": [
+        "over-discharge",
+        "over-discharge protection"
+      ],
+      "synonyms_zh": [
+        "過放電",
+        "過度放電"
+      ]
     },
     {
       "normalized_id": "ELEC-OCUR",
       "category": "ELEC",
       "name_zh": "過電流",
       "name_en": "Over-current",
-      "synonyms_en": ["over-current", "over-current protection"],
-      "synonyms_zh": ["過電流"]
+      "synonyms_en": [
+        "over-current",
+        "over-current protection"
+      ],
+      "synonyms_zh": [
+        "過電流"
+      ]
     },
     {
       "normalized_id": "ELEC-IR",
       "category": "ELEC",
       "name_zh": "絕緣、耐壓與導通",
       "name_en": "Insulation, Withstand Voltage and Continuity",
-      "synonyms_en": ["insulation resistance", "isolation resistance", "dielectric voltage withstand", "withstand voltage", "grounding continuity"],
-      "synonyms_zh": ["絕緣電阻", "隔離電阻", "耐壓", "介電耐壓", "接地連續性", "導通性"]
+      "synonyms_en": [
+        "insulation resistance",
+        "isolation resistance",
+        "dielectric voltage withstand",
+        "withstand voltage",
+        "grounding continuity"
+      ],
+      "synonyms_zh": [
+        "絕緣電阻",
+        "隔離電阻",
+        "耐壓",
+        "介電耐壓",
+        "接地連續性",
+        "導通性"
+      ]
     },
     {
       "normalized_id": "ELEC-CC",
       "category": "ELEC",
       "name_zh": "持續充電 / 恆壓充電",
       "name_en": "Continuous Charging / Constant Voltage Charging",
-      "synonyms_en": ["continuous charging", "constant voltage charging", "abnormal charging"],
-      "synonyms_zh": ["持續充電", "恆壓充電"]
+      "synonyms_en": [
+        "continuous charging",
+        "constant voltage charging",
+        "abnormal charging"
+      ],
+      "synonyms_zh": [
+        "持續充電",
+        "恆壓充電"
+      ]
     },
     {
       "normalized_id": "MECH-VIB",
       "category": "MECH",
       "name_zh": "振動",
       "name_en": "Vibration",
-      "synonyms_en": ["vibration", "vibration test"],
-      "synonyms_zh": ["振動", "振動測試"]
+      "synonyms_en": [
+        "vibration",
+        "vibration test"
+      ],
+      "synonyms_zh": [
+        "振動",
+        "振動測試"
+      ]
     },
     {
       "normalized_id": "MECH-SHOCK",
       "category": "MECH",
-      "name_zh": "機械衝擊",
+      "name_zh": "機械衝擊 / 模擬碰撞",
       "name_en": "Mechanical Shock",
-      "synonyms_en": ["shock", "mechanical shock", "half-sine shock"],
-      "synonyms_zh": ["機械衝擊", "衝擊"]
+      "synonyms_en": [
+        "shock",
+        "mechanical shock",
+        "half-sine shock"
+      ],
+      "synonyms_zh": [
+        "機械衝擊",
+        "衝擊",
+        "模擬碰撞",
+        "碰撞模擬"
+      ]
     },
     {
       "normalized_id": "MECH-IMPACT",
       "category": "MECH",
       "name_zh": "撞擊",
       "name_en": "Impact",
-      "synonyms_en": ["impact", "impact test"],
-      "synonyms_zh": ["撞擊"]
+      "synonyms_en": [
+        "impact",
+        "impact test"
+      ],
+      "synonyms_zh": [
+        "撞擊"
+      ]
     },
     {
       "normalized_id": "MECH-CRUSH",
       "category": "MECH",
       "name_zh": "擠壓",
       "name_en": "Crush",
-      "synonyms_en": ["crush", "crush test", "static force", "compression", "round bar crush"],
-      "synonyms_zh": ["擠壓", "壓碎", "圓棒擠壓"]
+      "synonyms_en": [
+        "crush",
+        "crush test",
+        "static force",
+        "compression",
+        "round bar crush"
+      ],
+      "synonyms_zh": [
+        "擠壓",
+        "壓碎",
+        "圓棒擠壓"
+      ]
     },
     {
       "normalized_id": "MECH-DROP",
       "category": "MECH",
       "name_zh": "落下 / 自由跌落",
       "name_en": "Drop / Free Fall",
-      "synonyms_en": ["drop", "free fall", "drop test"],
-      "synonyms_zh": ["落下", "自由跌落", "落摔"]
+      "synonyms_en": [
+        "drop",
+        "free fall",
+        "drop test"
+      ],
+      "synonyms_zh": [
+        "落下",
+        "自由跌落",
+        "落摔"
+      ]
     },
     {
       "normalized_id": "MECH-NAIL",
       "category": "MECH",
-      "name_zh": "穿刺",
+      "name_zh": "穿刺 / 淺刺",
       "name_en": "Nail Penetration",
-      "synonyms_en": ["nail penetration", "nail test", "penetration"],
-      "synonyms_zh": ["穿刺", "釘刺"]
-    },
-    {
-      "normalized_id": "MECH-CRASH",
-      "category": "MECH",
-      "name_zh": "碰撞模擬",
-      "name_en": "Simulated Crash / Crash Test",
-      "synonyms_en": ["crash", "simulated crash", "crash simulation"],
-      "synonyms_zh": ["碰撞模擬", "模擬碰撞"]
+      "synonyms_en": [
+        "nail penetration",
+        "nail test",
+        "penetration"
+      ],
+      "synonyms_zh": [
+        "穿刺",
+        "釘刺",
+        "淺刺"
+      ]
     },
     {
       "normalized_id": "MECH-PROJ",
       "category": "MECH",
       "name_zh": "燃燒拋射體試驗",
       "name_en": "Burning Projectile Test",
-      "synonyms_en": ["projectile", "bullet test", "burn and projectile", "burning jet"],
-      "synonyms_zh": ["拋射體", "子彈測試", "燃燒噴射", "加熱拋射"]
+      "synonyms_en": [
+        "projectile",
+        "bullet test",
+        "burn and projectile",
+        "burning jet"
+      ],
+      "synonyms_zh": [
+        "拋射體",
+        "子彈測試",
+        "燃燒噴射",
+        "加熱拋射"
+      ]
     },
     {
       "normalized_id": "MECH-STRESS",
       "category": "MECH",
-      "name_zh": "外殼應力",
-      "name_en": "Mold Stress / Case Stress",
-      "synonyms_en": ["mold stress", "housing stress", "case stress"],
-      "synonyms_zh": ["外殼應力", "模具應力"]
+      "name_zh": "模具 / 高溫外殼應力",
+      "name_en": "Mold Stress / High-Temp Case Stress",
+      "synonyms_en": [
+        "mold stress",
+        "housing stress",
+        "case stress"
+      ],
+      "synonyms_zh": [
+        "外殼應力",
+        "模具應力"
+      ]
     },
     {
       "normalized_id": "THERM-CYCLE",
       "category": "THERM",
-      "name_zh": "溫度循環",
-      "name_en": "Temperature Cycling / Thermal Test",
-      "synonyms_en": ["temperature cycling", "thermal cycling", "thermal test"],
-      "synonyms_zh": ["溫度循環", "溫度試驗"]
+      "name_zh": "溫度循環 / 溫度衝擊",
+      "name_en": "Temperature Cycling / Thermal Shock",
+      "synonyms_en": [
+        "temperature cycling",
+        "thermal cycling",
+        "thermal test"
+      ],
+      "synonyms_zh": [
+        "溫度循環",
+        "溫度試驗",
+        "溫度衝擊",
+        "熱衝擊"
+      ]
     },
     {
       "normalized_id": "THERM-ABUSE",
       "category": "THERM",
       "name_zh": "熱濫用 / 加熱",
       "name_en": "Thermal Abuse / Heating",
-      "synonyms_en": ["thermal abuse", "heating", "heat test", "oven test"],
-      "synonyms_zh": ["熱濫用", "加熱", "高溫測試"]
+      "synonyms_en": [
+        "thermal abuse",
+        "heating",
+        "heat test",
+        "oven test"
+      ],
+      "synonyms_zh": [
+        "熱濫用",
+        "加熱",
+        "高溫測試"
+      ]
     },
     {
       "normalized_id": "THERM-PROP",
       "category": "THERM",
       "name_zh": "熱擴散 / 熱失控",
       "name_en": "Thermal Propagation / Thermal Runaway",
-      "synonyms_en": ["thermal propagation", "thermal runaway", "cell-to-cell propagation"],
-      "synonyms_zh": ["熱擴散", "熱失控", "熱傳播"]
+      "synonyms_en": [
+        "thermal propagation",
+        "thermal runaway",
+        "cell-to-cell propagation"
+      ],
+      "synonyms_zh": [
+        "熱擴散",
+        "熱失控",
+        "熱傳播"
+      ]
     },
     {
       "normalized_id": "THERM-ALT",
       "category": "THERM",
       "name_zh": "低氣壓 / 高海拔模擬",
       "name_en": "Altitude Simulation / Low Pressure",
-      "synonyms_en": ["altitude simulation", "low pressure", "altitude test"],
-      "synonyms_zh": ["低氣壓", "高海拔模擬", "高空模擬"]
-    },
-    {
-      "normalized_id": "THERM-SHOCK",
-      "category": "THERM",
-      "name_zh": "溫度衝擊",
-      "name_en": "Thermal Shock",
-      "synonyms_en": ["thermal shock", "rapid temperature change"],
-      "synonyms_zh": ["溫度衝擊", "熱衝擊"]
+      "synonyms_en": [
+        "altitude simulation",
+        "low pressure",
+        "altitude test"
+      ],
+      "synonyms_zh": [
+        "低氣壓",
+        "高海拔模擬",
+        "高空模擬"
+      ]
     },
     {
       "normalized_id": "THERM-STAB",
       "category": "THERM",
-      "name_zh": "熱穩定性",
-      "name_en": "Thermal Stability",
-      "synonyms_en": ["thermal stability"],
-      "synonyms_zh": ["熱穩定性"]
+      "name_zh": "熱穩定性 / 絕熱量熱",
+      "name_en": "Thermal Stability / Adiabatic Calorimetry",
+      "synonyms_en": [
+        "thermal stability"
+      ],
+      "synonyms_zh": [
+        "熱穩定性",
+        "絕熱溫升",
+        "絕熱溫升特性",
+        "加速量熱"
+      ]
     },
     {
       "normalized_id": "THERM-FIRE",
       "category": "THERM",
       "name_zh": "外部火燒",
       "name_en": "Fire Resistance / External Fire",
-      "synonyms_en": ["fire resistance", "external fire", "fire test", "fire exposure"],
-      "synonyms_zh": ["外部火燒", "防火測試", "火燒測試"]
+      "synonyms_en": [
+        "fire resistance",
+        "external fire",
+        "fire test",
+        "fire exposure"
+      ],
+      "synonyms_zh": [
+        "外部火燒",
+        "防火測試",
+        "火燒測試"
+      ]
     },
     {
       "normalized_id": "THERM-WATER",
       "category": "THERM",
       "name_zh": "浸水",
       "name_en": "Water Immersion / Submersion",
-      "synonyms_en": ["water immersion", "submersion", "immersion", "IPX7"],
-      "synonyms_zh": ["浸水", "沉水"]
+      "synonyms_en": [
+        "water immersion",
+        "submersion",
+        "immersion",
+        "IPX7"
+      ],
+      "synonyms_zh": [
+        "浸水",
+        "沉水"
+      ]
     },
     {
       "normalized_id": "THERM-HUMID",
       "category": "THERM",
       "name_zh": "濕熱循環",
       "name_en": "Damp Heat / Humidity Cycling",
-      "synonyms_en": ["damp heat", "humidity cycling", "moisture"],
-      "synonyms_zh": ["濕熱循環", "濕度測試", "交變濕熱"]
+      "synonyms_en": [
+        "damp heat",
+        "humidity cycling",
+        "moisture"
+      ],
+      "synonyms_zh": [
+        "濕熱循環",
+        "濕度測試",
+        "交變濕熱"
+      ]
     },
     {
       "normalized_id": "THERM-SALT",
       "category": "THERM",
       "name_zh": "鹽霧",
       "name_en": "Salt Spray / Salt Mist",
-      "synonyms_en": ["salt spray", "salt mist", "salt fog"],
-      "synonyms_zh": ["鹽霧", "鹽霧測試", "鹽霧性能"]
+      "synonyms_en": [
+        "salt spray",
+        "salt mist",
+        "salt fog"
+      ],
+      "synonyms_zh": [
+        "鹽霧",
+        "鹽霧測試",
+        "鹽霧性能"
+      ]
     },
     {
       "normalized_id": "THERM-HOTUSE",
       "category": "THERM",
       "name_zh": "高溫使用",
       "name_en": "High Temperature Use",
-      "synonyms_en": ["high temperature use"],
-      "synonyms_zh": ["高溫使用"]
+      "synonyms_en": [
+        "high temperature use"
+      ],
+      "synonyms_zh": [
+        "高溫使用"
+      ]
     },
     {
       "normalized_id": "BMS-TEMP-CTRL",
       "category": "BMS",
-      "name_zh": "充放電溫度控制",
-      "name_en": "Charge / Discharge Temperature Control",
-      "synonyms_en": ["charge/discharge temperature control", "charging temperature protection", "discharging temperature protection"],
-      "synonyms_zh": ["充放電溫度控制", "充電溫度保護", "放電溫度保護"]
+      "name_zh": "過溫保護 / 充放電溫度控制",
+      "name_en": "Over-temperature Protection / Charge-Discharge Temperature Control",
+      "synonyms_en": [
+        "charge/discharge temperature control",
+        "charging temperature protection",
+        "discharging temperature protection"
+      ],
+      "synonyms_zh": [
+        "充放電溫度控制",
+        "充電溫度保護",
+        "放電溫度保護",
+        "過溫保護",
+        "過熱控制"
+      ]
     },
     {
       "normalized_id": "BMS-ALARM",
       "category": "BMS",
       "name_zh": "BMS 報警與保護功能",
       "name_en": "BMS Alarm and Protection",
-      "synonyms_en": ["alarm and protection"],
-      "synonyms_zh": ["報警和保護功能"]
+      "synonyms_en": [
+        "alarm and protection"
+      ],
+      "synonyms_zh": [
+        "報警和保護功能"
+      ]
     },
     {
       "normalized_id": "ENV-H2",
       "category": "ENV",
       "name_zh": "氫氣排放",
       "name_en": "Hydrogen Emission",
-      "synonyms_en": ["hydrogen emission"],
-      "synonyms_zh": ["氫氣排放"]
+      "synonyms_en": [
+        "hydrogen emission"
+      ],
+      "synonyms_zh": [
+        "氫氣排放"
+      ]
     },
     {
       "normalized_id": "MECH-SWALLOW",
       "category": "MECH",
       "name_zh": "吞嚥量規檢查",
       "name_en": "Swallowing Gauge Check",
-      "synonyms_en": ["swallowing gauge", "ingestion gauge"],
-      "synonyms_zh": ["吞嚥量規", "警示說明"]
+      "synonyms_en": [
+        "swallowing gauge",
+        "ingestion gauge"
+      ],
+      "synonyms_zh": [
+        "吞嚥量規",
+        "警示說明"
+      ]
     },
     {
       "normalized_id": "THERM-BALLPRESS",
       "category": "THERM",
       "name_zh": "耐異常熱（球壓）",
       "name_en": "Resistance to Abnormal Heat (Ball Pressure)",
-      "synonyms_en": ["ball pressure", "abnormal heat"],
-      "synonyms_zh": ["耐異常熱", "球壓試驗"]
+      "synonyms_en": [
+        "ball pressure",
+        "abnormal heat"
+      ],
+      "synonyms_zh": [
+        "耐異常熱",
+        "球壓試驗"
+      ]
     },
     {
       "normalized_id": "THERM-TEMPTEST",
       "category": "THERM",
-      "name_zh": "運作溫度測試",
-      "name_en": "Operating Temperature Test",
-      "synonyms_en": ["temperature test", "temperature rise"],
-      "synonyms_zh": ["溫度測試", "溫升"]
+      "name_zh": "運作溫度與工作極限",
+      "name_en": "Operating Temperature and Normal Operations Test",
+      "synonyms_en": [
+        "temperature test",
+        "temperature rise"
+      ],
+      "synonyms_zh": [
+        "溫度測試",
+        "溫升",
+        "正常運行",
+        "工作極限"
+      ]
     },
     {
       "normalized_id": "THERM-COOLFAIL",
       "category": "THERM",
       "name_zh": "冷卻失效",
       "name_en": "Cooling System Failure",
-      "synonyms_en": ["cooling failure", "blocked vents", "fan failure"],
-      "synonyms_zh": ["冷卻系統失效", "風扇斷開", "通風口阻塞"]
+      "synonyms_en": [
+        "cooling failure",
+        "blocked vents",
+        "fan failure"
+      ],
+      "synonyms_zh": [
+        "冷卻系統失效",
+        "風扇斷開",
+        "通風口阻塞"
+      ]
     },
     {
       "normalized_id": "ELEC-PLATING",
       "category": "ELEC",
       "name_zh": "析鋰檢查",
       "name_en": "Lithium Plating Check",
-      "synonyms_en": ["lithium plating"],
-      "synonyms_zh": ["析鋰"]
+      "synonyms_en": [
+        "lithium plating"
+      ],
+      "synonyms_zh": [
+        "析鋰"
+      ]
     },
     {
       "normalized_id": "ELEC-ESD",
       "category": "ELEC",
       "name_zh": "靜電放電",
       "name_en": "Electrostatic Discharge",
-      "synonyms_en": ["electrostatic discharge", "ESD"],
-      "synonyms_zh": ["靜電放電"]
+      "synonyms_en": [
+        "electrostatic discharge",
+        "ESD"
+      ],
+      "synonyms_zh": [
+        "靜電放電"
+      ]
     },
     {
       "normalized_id": "ELEC-FAULT",
       "category": "ELEC",
       "name_zh": "零件故障",
       "name_en": "Component Fault",
-      "synonyms_en": ["component fault", "single fault"],
-      "synonyms_zh": ["零件故障"]
+      "synonyms_en": [
+        "component fault",
+        "single fault"
+      ],
+      "synonyms_zh": [
+        "零件故障"
+      ]
     },
     {
       "normalized_id": "ELEC-RELAY",
       "category": "ELEC",
       "name_zh": "繼電器燒毀",
       "name_en": "Relay and Solenoid Burnout",
-      "synonyms_en": ["relay burnout", "solenoid burnout"],
-      "synonyms_zh": ["繼電器", "電磁閥燒毀"]
-    },
-    {
-      "normalized_id": "ELEC-IR-ALT",
-      "category": "ELEC",
-      "name_zh": "高海拔絕緣電阻",
-      "name_en": "High Altitude Insulation Resistance",
-      "synonyms_en": ["insulation resistance at altitude"],
-      "synonyms_zh": ["高海拔絕緣"]
-    },
-    {
-      "normalized_id": "ELEC-WV-ALT",
-      "category": "ELEC",
-      "name_zh": "高海拔耐壓",
-      "name_en": "High Altitude Withstand Voltage",
-      "synonyms_en": ["withstand voltage at altitude"],
-      "synonyms_zh": ["高海拔耐壓"]
+      "synonyms_en": [
+        "relay burnout",
+        "solenoid burnout"
+      ],
+      "synonyms_zh": [
+        "繼電器",
+        "電磁閥燒毀"
+      ]
     },
     {
       "normalized_id": "MECH-CONN",
       "category": "MECH",
       "name_zh": "接插件防反插",
       "name_en": "Anti-reverse Connector",
-      "synonyms_en": ["reverse connection prevention", "connector polarization"],
-      "synonyms_zh": ["防反插", "防呆接口"]
+      "synonyms_en": [
+        "reverse connection prevention",
+        "connector polarization"
+      ],
+      "synonyms_zh": [
+        "防反插",
+        "防呆接口"
+      ]
     },
     {
       "normalized_id": "MECH-PRESS",
       "category": "MECH",
-      "name_zh": "液冷管路耐壓",
-      "name_en": "Cooling Pipeline Pressure Withstand",
-      "synonyms_en": ["coolant pipe pressure test"],
-      "synonyms_zh": ["液冷管路耐壓"]
+      "name_zh": "管路與壓力耐受",
+      "name_en": "Pipeline and Fluid Pressure / Leakage Test",
+      "synonyms_en": [
+        "coolant pipe pressure test"
+      ],
+      "synonyms_zh": [
+        "液冷管路耐壓",
+        "壓力耐受",
+        "洩漏測試",
+        "耐壓強度"
+      ]
     },
     {
       "normalized_id": "BMS-MONITOR",
       "category": "BMS",
       "name_zh": "BMS 監測與記錄",
       "name_en": "BMS Monitoring and Logging",
-      "synonyms_en": ["intelligent management", "BMS logging"],
-      "synonyms_zh": ["智能管理", "狀態記錄"]
+      "synonyms_en": [
+        "intelligent management",
+        "BMS logging"
+      ],
+      "synonyms_zh": [
+        "智能管理",
+        "狀態記錄"
+      ]
     },
     {
       "normalized_id": "BMS-COMM",
       "category": "BMS",
       "name_zh": "BMS 互認協同",
       "name_en": "BMS Mutual Recognition",
-      "synonyms_en": ["mutual recognition", "charger-battery communication"],
-      "synonyms_zh": ["互認協同"]
+      "synonyms_en": [
+        "mutual recognition",
+        "charger-battery communication"
+      ],
+      "synonyms_zh": [
+        "互認協同"
+      ]
     },
     {
       "normalized_id": "BMS-UVLOCK",
       "category": "BMS",
-      "name_zh": "欠壓禁用",
-      "name_en": "Under-voltage Lockout",
-      "synonyms_en": ["under voltage disable"],
-      "synonyms_zh": ["欠壓禁用"]
+      "name_zh": "異常 / 欠壓禁用",
+      "name_en": "Abnormal / Under-voltage Lockout",
+      "synonyms_en": [
+        "under voltage disable"
+      ],
+      "synonyms_zh": [
+        "欠壓禁用",
+        "異常禁用"
+      ]
     },
     {
-      "normalized_id": "THERM-ADIA",
+      "normalized_id": "MECH-ROLL",
+      "category": "MECH",
+      "name_zh": "翻滾 / 旋轉測試",
+      "name_en": "Rollover / Rotation Test",
+      "synonyms_en": [
+        "rollover",
+        "roll over",
+        "rotation test"
+      ],
+      "synonyms_zh": [
+        "翻滾",
+        "翻滾測試",
+        "旋轉測試"
+      ]
+    },
+    {
+      "normalized_id": "MECH-ENCL",
+      "category": "MECH",
+      "name_zh": "外殼與結構強度",
+      "name_en": "Enclosure and Structural Strength",
+      "synonyms_en": [
+        "steady force",
+        "flexing force",
+        "handle loading",
+        "wall mount",
+        "strain relief"
+      ],
+      "synonyms_zh": [
+        "外殼強度",
+        "穩態力",
+        "撓曲力",
+        "提把強度",
+        "把手負載",
+        "壁掛固定",
+        "電線固定"
+      ]
+    },
+    {
+      "normalized_id": "THERM-FLAME",
       "category": "THERM",
-      "name_zh": "絕熱溫升",
-      "name_en": "Adiabatic Temperature Rise",
-      "synonyms_en": ["adiabatic temperature rise"],
-      "synonyms_zh": ["絕熱溫升特性"]
+      "name_zh": "外殼與材料阻燃",
+      "name_en": "Enclosure and Material Flame Retardancy",
+      "synonyms_en": [
+        "flame retardant",
+        "flame retardance",
+        "flammability rating",
+        "needle flame"
+      ],
+      "synonyms_zh": [
+        "阻燃要求",
+        "阻燃性",
+        "材料阻燃",
+        "外殼阻燃"
+      ]
+    },
+    {
+      "normalized_id": "MECH-BALLISTIC",
+      "category": "MECH",
+      "name_zh": "彈道 / 武器射擊",
+      "name_en": "Ballistic / Weapons Penetration",
+      "synonyms_en": [
+        "weapons characterization",
+        "ballistic",
+        "projectile penetration",
+        "gunshot"
+      ],
+      "synonyms_zh": [
+        "武器射擊",
+        "槍擊穿刺",
+        "彈道射擊"
+      ]
     }
   ],
   "test_objects": [
@@ -406,19 +733,48 @@
       "id": "CELL",
       "name_zh": "電芯 / 單電池",
       "name_en": "Cell",
-      "maps_from": ["cell", "single cell", "coin cell", "button cell", "component cell", "single cell battery", "電芯", "單電池", "鈕扣電池"]
+      "maps_from": [
+        "cell",
+        "single cell",
+        "coin cell",
+        "button cell",
+        "component cell",
+        "single cell battery",
+        "電芯",
+        "單電池",
+        "鈕扣電池"
+      ]
     },
     {
       "id": "MODULE",
       "name_zh": "模組",
       "name_en": "Module",
-      "maps_from": ["module", "cell block", "battery block", "cluster", "模組", "電池模組"]
+      "maps_from": [
+        "module",
+        "cell block",
+        "battery block",
+        "cluster",
+        "模組",
+        "電池模組"
+      ]
     },
     {
       "id": "PACK_SYSTEM",
       "name_zh": "電池包 / 系統",
       "name_en": "Pack / System",
-      "maps_from": ["pack", "battery pack", "battery system", "system", "ESS", "power bank", "UAS", "vehicle", "電池包", "電池系統", "儲能系統"]
+      "maps_from": [
+        "pack",
+        "battery pack",
+        "battery system",
+        "system",
+        "ESS",
+        "power bank",
+        "UAS",
+        "vehicle",
+        "電池包",
+        "電池系統",
+        "儲能系統"
+      ]
     }
   ]
 }

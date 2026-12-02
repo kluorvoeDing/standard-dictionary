@@ -800,7 +800,7 @@
       "name_zh": "拋射體測試 (Projectile Test / Fire Exposure)",
       "name_en": "Projectile Test (Fire Exposure Test)",
       "section": "20",
-      "category": "THERM",
+      "category": "MECH",
       "subcategory": "火焰暴露",
       "test_objects": [
         "CELL"

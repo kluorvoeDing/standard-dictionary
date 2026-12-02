@@ -681,7 +681,7 @@
           "source_reference": "7.8；4.5.1"
         },
         "nail_diameter": {
-          "value": "直徑 ϕ5 mm 耐高溫鋼針",
+          "value": "直徑 Φ5 mm 耐高溫鋼針",
           "detail": "直徑 ϕ5 mm 的耐高溫鋼針，針尖圓錐角 45°。",
           "source_reference": "7.8"
         },
@@ -1145,7 +1145,7 @@
     },
     {
       "id": "GB40559-8.8",
-      "normalized_id": "THERM-FIRE",
+      "normalized_id": "THERM-FLAME",
       "name_zh": "阻燃要求 (電池組)",
       "name_en": "Flame Retardance (Battery System)",
       "section": "8.8",
@@ -1579,7 +1579,7 @@
       "name_zh": "充電溫度保護 (電池組)",
       "name_en": "Charging Temperature Protection (Battery System)",
       "section": "9.8",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "熱濫用 / 高溫測試 (Thermal Abuse)",
       "test_objects": [
         "PACK_SYSTEM"
@@ -1636,7 +1636,7 @@
       "name_zh": "放電溫度保護 (電池組)",
       "name_en": "Discharging Temperature Protection (Battery System)",
       "section": "9.9",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "熱濫用 / 高溫測試 (Thermal Abuse)",
       "test_objects": [
         "PACK_SYSTEM"

@@ -63,6 +63,18 @@
 >
 > CI（`ui-check.yml`）會以 `npm run lint:ui` 檢查 `frontend/src` 與 `api/`：不得出現 emoji、不得新增寫死的顏色（`#rrggbb`／`rgba()`，白色與純黑白遮罩除外）、不得新增中英並列標題、不得有小於 12px 的字級（請用 `--fs-*` token），並確認前端能建置。既有違規記在 `scripts/ui_style_baseline.json`（每檔上限，只能降不能升）；清掉後執行 `node scripts/check_ui_style.mjs --update-baseline` 降低基準線。
 
+## 2026-12-02 (Data - 全庫分類代號 normalized_id 盤點與優化)
+- 事件：接續使用者查詢 `GB 44240-2024` §7.7「淺刺」為何未出現於穿刺比對欄位後，於分支 `data/taxonomy-cleanup` 完成全庫 34 份標準、585 項測試之 `normalized_id` 與 `category` 全面盤點與優化。
+- 背景：早期建立 `taxonomy.json` 時部分測試權宜歸類，導致跨標準同類測試被拆散、不同性質測試混於同一代號桶子、存在單標準孤兒代號，且有 26 筆測項 `category` 與 `normalized_id` 前綴不一致。
+- 內容：
+  - **分類重整（共調整 50 項測項 `normalized_id`，對齊 37 筆 `category`）**：
+    1. 穿刺／淺刺統一（依針具手段）：將 `GB44240-7.7`（淺刺）自 `ELEC-SC-INT` 改歸 `MECH-NAIL`（更名「穿刺 / 淺刺」），並將 `apparatus`/`speed` 鍵名對齊為 `nail_diameter`/`penetration_speed`（保留全部數值與 `source_reference`）。
+    2. 明確錯置與分散項整併：修正強制放電誤歸 `ELEC-OD`（`UL1973-E8`、`ULC2580-B2-9` → `ELEC-FD`）、重錘衝擊誤歸 `MECH-SHOCK`（`UL1973-E4` → `MECH-IMPACT`）、異常充電誤歸 `ELEC-OCUR`（`UL2056-13` → `ELEC-OC`）、端口誤操作（`GB47372-6.7` → `ELEC-FD`）、異常禁用（`GB47372-6.10` → `BMS-UVLOCK`）；8 份標準之 BMS 過溫保護／過熱控制自 `THERM-ABUSE` 改歸 `BMS-TEMP-CTRL`；`GBT36276-6.7.4.2.1/6.7.4.2.2` 自 `THERM-ABUSE` 改歸 `THERM-PROP`；4 份 UL 不平衡充電統一併入 `ELEC-OC`；3 份翻滾／旋轉測試統一為 `MECH-ROLL`；運作溫度測試統一為 `THERM-TEMPTEST`。
+    3. 孤兒代碼消滅與大雜燴拆細：停用 `MECH-CRASH`（併入 `MECH-SHOCK`）、`THERM-SHOCK`（併入 `THERM-CYCLE`）、`THERM-ADIA`（併入 `THERM-STAB`）、`ELEC-IR-ALT`/`ELEC-WV-ALT`（併入 `ELEC-IR`）共 5 個代碼；由 `MECH-STRESS` 拆出 `MECH-ENCL`（外殼與結構強度）、由 `THERM-FIRE` 拆出 `THERM-FLAME`（外殼與材料阻燃）、由 `MECH-PROJ` 拆出 `MECH-BALLISTIC`（彈道／武器射擊），並將 `UL9540-38/39` 併入 `MECH-PRESS`。`taxonomy.json` 分類代號由 47 個精簡為 46 個，跨標準類別前綴不一致由 26 筆降為 0 筆。
+  - **結構與寫法一致性**：同步更新 `data/field_schema.json` 允許欄位鍵清單；統一 9 處純屬同義寫法之參數文字，將 `scripts/review/near_same_baseline.json` 基準線由 257 降至 253。
+- 影響：`npm run check:all`（0 錯誤 0 警告）、`check_numbers.mjs --all`（34/34 標準 0 遺失）、`audit_enrichment.mjs`（樣板值 0 筆、重複欄位 0 筆）及 `frontend` Vite 建置全數通過。
+- 後續：待使用者審核 `data/taxonomy-cleanup` 分支變更後，再決定是否合併回 `main` 與推送。
+
 ## 2026-11-17 (Data & Review - 第二輪技術參數出處補齊、錯置欄位修正與寫法統一 T1–T4)
 - 事件：依 `docs/ANTIGRAVITY_資料工作單.md`（T1～T4）於分支 `data/sources-round2` 完成第二輪 21 份標準技術參數出處補齊、錯置欄位修正、`UL1642-2022` 測試代號唯一化及跨標準同義寫法統一。
 - 背景：前次審查後尚有 21 份標準未完成逐項原文出處核對，且 `UL1642-2022` 與 `UL1642` 共用 `UL1642-T10`～`T20` 代號、跨標準存在部分錯置欄位及同義不同寫法。

@@ -119,7 +119,7 @@
       ],
       "conditions": {
         "charging_current": {
-          "value": "3 × Ic (最大充電電流)",
+          "value": "3 × Ic",
           "detail": "施加製造商指定之最大充電電流 (Ic) 的 3 倍恆定充電電流。",
           "source_reference": "12.3；12.8；12.13"
         },
@@ -548,7 +548,7 @@
     },
     {
       "id": "UL2054-T23",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ENCL",
       "name_zh": "穩態力測試 (Steady Force Test)",
       "name_en": "Steady Force Test",
       "section": "23",
@@ -758,7 +758,7 @@
       "name_zh": "拋射體測試 (Projectile Test)",
       "name_en": "Projectile Test",
       "section": "26",
-      "category": "THERM",
+      "category": "MECH",
       "subcategory": "火燒",
       "test_objects": [
         "CELL"

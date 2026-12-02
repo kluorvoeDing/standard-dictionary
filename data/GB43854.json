@@ -513,7 +513,7 @@
       "name_zh": "電池組 - 溫度保護試驗",
       "name_en": "Pack - Temperature Protection Test",
       "section": "5.2.1.6, 6.4.1.6",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "溫度保護 (Temperature Protection)",
       "test_objects": [
         "PACK_SYSTEM"
@@ -876,7 +876,7 @@
     },
     {
       "id": "GB43854-T16",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ENCL",
       "name_zh": "電池組 - 提把強度試驗",
       "name_en": "Pack - Handle Strength Test",
       "section": "5.2.2.5, 6.4.2.5",
@@ -1220,7 +1220,7 @@
     },
     {
       "id": "GB43854-T22",
-      "normalized_id": "THERM-FIRE",
+      "normalized_id": "THERM-FLAME",
       "name_zh": "電池組 - 阻燃性試驗",
       "name_en": "Pack - Flame Retardancy Test",
       "section": "5.2.3.6, 6.4.3.6",

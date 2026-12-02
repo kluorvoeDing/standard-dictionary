@@ -576,7 +576,7 @@
     },
     {
       "id": "ULC2580-T34",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ROLL",
       "name_zh": "旋轉測試 (Rotation / Rollover)",
       "name_en": "Rotation Test",
       "section": "34",
@@ -1531,7 +1531,7 @@
     },
     {
       "id": "ULC2580-B2-9",
-      "normalized_id": "ELEC-OD",
+      "normalized_id": "ELEC-FD",
       "name_zh": "單電池強制放電 (Cell Forced Discharge)",
       "name_en": "Cell Forced Discharge Test",
       "section": "Annex B2.9",
@@ -1571,7 +1571,7 @@
     {
       "id": "ULC2580-B2-10",
       "section": "B2.10",
-      "category": "THERM",
+      "category": "MECH",
       "subcategory": "FIRE",
       "name_en": "Projectile Test",
       "name_zh": "加熱拋射測試",

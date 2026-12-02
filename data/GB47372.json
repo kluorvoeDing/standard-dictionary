@@ -227,11 +227,11 @@
     },
     {
       "id": "GB47372-6.5",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "BMS-TEMP-CTRL",
       "name_zh": "充放電溫度控制 (移動電源)",
       "name_en": "Charge/Discharge Temperature Control (Power Bank)",
       "section": "6.5",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "過溫保護 (Over-temperature Protection)",
       "test_objects": [
         "PACK_SYSTEM"
@@ -326,7 +326,7 @@
     },
     {
       "id": "GB47372-6.7",
-      "normalized_id": "ELEC-CC",
+      "normalized_id": "ELEC-FD",
       "name_zh": "端口誤操作 (移動電源)",
       "name_en": "Port Misoperation (Power Bank)",
       "section": "6.7",
@@ -380,7 +380,7 @@
       "name_zh": "智能管理 (移動電源)",
       "name_en": "Intelligent Management (Power Bank)",
       "section": "6.8",
-      "category": "ELEC",
+      "category": "BMS",
       "subcategory": "智能管理 (Intelligent Management)",
       "test_objects": [
         "PACK_SYSTEM"
@@ -461,11 +461,11 @@
     },
     {
       "id": "GB47372-6.10",
-      "normalized_id": "ELEC-OD",
+      "normalized_id": "BMS-UVLOCK",
       "name_zh": "異常禁用 (移動電源)",
       "name_en": "Abnormal Disable (Power Bank)",
       "section": "6.10",
-      "category": "ELEC",
+      "category": "BMS",
       "subcategory": "欠壓與過壓禁用 (Under/Over-voltage Disable)",
       "test_objects": [
         "PACK_SYSTEM"

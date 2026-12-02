@@ -625,11 +625,11 @@
     },
     {
       "id": "AIS-156-THERM-ABUSE",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "BMS-TEMP-CTRL",
       "name_zh": "過溫保護測試 (Over-temperature Protection)",
       "name_en": "Over-temperature Protection Test",
       "section": "6.9.1, Annex 8I",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "熱濫用 (Thermal Abuse)",
       "test_objects": [
         "PACK_SYSTEM"
@@ -651,7 +651,7 @@
           "source_reference": "Annex 8I 3.3；Annex 8I 3.3.1；Annex 8I 3.3.2"
         },
         "termination": {
-          "value": "REESS 抑制或限制充放電，或溫度穩定（2 小時內變化 < 4 °C）",
+          "value": "過溫保護抑制或限制充放電，或溫度穩定（2 小時內變化 < 4 °C）",
           "detail": "測試持續直至 REESS 抑制或限制充放電，或溫度穩定 (2 小時內溫度梯度小於 4 °C)。",
           "source_reference": "Annex 8I 3.4"
         },

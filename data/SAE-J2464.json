@@ -366,7 +366,7 @@
     },
     {
       "id": "SAE-J2464-4.3.4",
-      "normalized_id": "MECH-STRESS",
+      "normalized_id": "MECH-ROLL",
       "name_zh": "翻滾測試",
       "name_en": "Rollover Test",
       "section": "4.3.4",
@@ -418,7 +418,7 @@
       "name_zh": "浸水測試",
       "name_en": "Immersion Test",
       "section": "4.3.5",
-      "category": "ENV",
+      "category": "THERM",
       "test_objects": [
         "MODULE",
         "PACK_SYSTEM"
@@ -751,7 +751,7 @@
     },
     {
       "id": "SAE-J2464-4.4.4",
-      "normalized_id": "THERM-SHOCK",
+      "normalized_id": "THERM-CYCLE",
       "name_zh": "熱衝擊循環測試",
       "name_en": "Thermal Shock Cycling",
       "section": "4.4.4",
@@ -778,7 +778,7 @@
           "source_reference": "4.4.4.1；4.4.4.2"
         },
         "soc": {
-          "value": "最大操作荷電狀態 (100% SOC)",
+          "value": "100% SOC",
           "detail": "受測件處於最大工作荷電狀態 (maximum operating state of charge)。",
           "source_reference": "4.4.4.1"
         },

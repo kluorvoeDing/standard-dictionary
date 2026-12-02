@@ -616,11 +616,11 @@
     },
     {
       "id": "AIS-038-IX-I",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "BMS-TEMP-CTRL",
       "name_zh": "過溫度保護測試 (Over-temperature Protection)",
       "name_en": "Annexure IX-I: Over-temperature protection",
       "section": "6.9, Annexure IX-I",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "熱濫用 (Thermal Abuse)",
       "test_objects": [
         "PACK_SYSTEM"
@@ -637,7 +637,7 @@
           "source_reference": "Annexure IX-I, 4.2"
         },
         "termination": {
-          "value": "過溫保護抑制／限制充放電，或溫度穩定（2 小時內變化 < 4 °C）",
+          "value": "過溫保護抑制或限制充放電，或溫度穩定（2 小時內變化 < 4 °C）",
           "detail": "持續測試直到待測設備抑制或限制充電／放電（整車測試為車輛終止充放電），或受測設備溫度穩定（2 小時內溫度梯度變化小於 4 °C）；整車測試另包含自充放電循環起滿 3 小時或違反 6.9.2.1 驗收準則（測試前冷卻系統依 3.2／5.1 停用或降載）。",
           "source_reference": "Annexure IX-I, 4.4；Annexure IX-I, 6.2"
         },

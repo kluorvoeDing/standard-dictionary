@@ -541,7 +541,7 @@
     },
     {
       "id": "GB38031-8.2.3",
-      "normalized_id": "MECH-CRASH",
+      "normalized_id": "MECH-SHOCK",
       "name_zh": "模擬碰撞試驗 (電池包或系統)",
       "name_en": "Simulated Collision Test (Battery Pack or System)",
       "section": "8.2.3",
@@ -879,7 +879,7 @@
     },
     {
       "id": "GB38031-8.2.8",
-      "normalized_id": "THERM-SHOCK",
+      "normalized_id": "THERM-CYCLE",
       "name_zh": "溫度衝擊試驗 (電池包或系統)",
       "name_en": "Temperature Shock Test (Battery Pack or System)",
       "section": "8.2.8",
@@ -1045,11 +1045,11 @@
     },
     {
       "id": "GB38031-8.2.11",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "BMS-TEMP-CTRL",
       "name_zh": "過溫保護試驗 (電池系統)",
       "name_en": "Over-temperature Protection Test (Battery System)",
       "section": "8.2.11",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "過溫保護 (Over-temperature Protection)",
       "test_objects": [
         "PACK_SYSTEM"

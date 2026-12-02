@@ -1318,11 +1318,11 @@
     },
     {
       "id": "GB40165-9.9",
-      "normalized_id": "THERM-ABUSE",
+      "normalized_id": "BMS-TEMP-CTRL",
       "name_zh": "過熱控制",
       "name_en": "Overheat Control",
       "section": "9.9",
-      "category": "THERM",
+      "category": "BMS",
       "subcategory": "過溫保護",
       "test_objects": [
         "PACK_SYSTEM"
